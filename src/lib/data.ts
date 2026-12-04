@@ -20,8 +20,7 @@ export const profile = {
   github: 'EmiDan',
   githubUrl: 'https://github.com/emyrniel',
   linkedin: 'Emirul Daniel',
-  // Replace with your exact LinkedIn profile URL (e.g. https://www.linkedin.com/in/your-handle)
-  linkedinUrl: 'https://www.linkedin.com/search/results/people/?keywords=Emirul%20Daniel',
+  linkedinUrl: 'https://www.linkedin.com/in/emirul-daniel-080192454/',
   location: 'Melaka, Malaysia',
 };
 
